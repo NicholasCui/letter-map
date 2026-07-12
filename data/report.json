@@ -1,0 +1,327 @@
+{
+  "generatedAt": "2026-07-12T09:17:45.677Z",
+  "counts": {
+    "records": 56,
+    "rawGroups": 56,
+    "sourcePages": 141,
+    "archivePages": 141,
+    "transcribedPages": 137,
+    "recordsWithTranscript": 56,
+    "relationshipEntries": 56,
+    "reviewItems": 39
+  },
+  "rawWithoutRecord": [],
+  "recordsWithoutRaw": [],
+  "missingRelationshipEntries": [],
+  "catalogEntriesWithoutRecord": [],
+  "unknownDates": [
+    "L039",
+    "L046",
+    "L047",
+    "L048",
+    "L050",
+    "L052",
+    "L053",
+    "L054",
+    "L055",
+    "L056"
+  ],
+  "recordsWithoutTranscript": [],
+  "incompleteTranscriptions": [
+    {
+      "id": "L002",
+      "transcribedPages": 1,
+      "totalPages": 2
+    },
+    {
+      "id": "L005",
+      "transcribedPages": 1,
+      "totalPages": 2
+    },
+    {
+      "id": "L006",
+      "transcribedPages": 1,
+      "totalPages": 2
+    },
+    {
+      "id": "L007",
+      "transcribedPages": 1,
+      "totalPages": 2
+    }
+  ],
+  "pageCountMismatches": [
+    {
+      "id": "L039",
+      "recordedPages": 1,
+      "sourcePages": 2
+    },
+    {
+      "id": "L040",
+      "recordedPages": 1,
+      "sourcePages": 2
+    },
+    {
+      "id": "L042",
+      "recordedPages": 1,
+      "sourcePages": 2
+    },
+    {
+      "id": "L045",
+      "recordedPages": 5,
+      "sourcePages": 6
+    }
+  ],
+  "reviewItems": [
+    {
+      "id": "L003",
+      "status": [
+        "uncertain-identity"
+      ]
+    },
+    {
+      "id": "L004",
+      "status": [
+        "date-needs-review"
+      ]
+    },
+    {
+      "id": "L005",
+      "status": [
+        "inferred-date",
+        "probable-recipient"
+      ]
+    },
+    {
+      "id": "L008",
+      "status": [
+        "uncertain-identity"
+      ]
+    },
+    {
+      "id": "L010",
+      "status": [
+        "inferred-year"
+      ]
+    },
+    {
+      "id": "L013",
+      "status": [
+        "uncertain-identity"
+      ]
+    },
+    {
+      "id": "L014",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    {
+      "id": "L016",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    {
+      "id": "L018",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    {
+      "id": "L020",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    {
+      "id": "L022",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    {
+      "id": "L023",
+      "status": [
+        "probable-recipient"
+      ]
+    },
+    {
+      "id": "L024",
+      "status": [
+        "unresolved-sender",
+        "unresolved-recipient"
+      ]
+    },
+    {
+      "id": "L025",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    {
+      "id": "L026",
+      "status": [
+        "uncertain-sender",
+        "references-missing-letter"
+      ]
+    },
+    {
+      "id": "L027",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    {
+      "id": "L029",
+      "status": [
+        "uncertain-sender",
+        "probable-recipient"
+      ]
+    },
+    {
+      "id": "L031",
+      "status": [
+        "partial-date",
+        "uncertain-sender"
+      ]
+    },
+    {
+      "id": "L032",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    {
+      "id": "L033",
+      "status": [
+        "probable-recipient"
+      ]
+    },
+    {
+      "id": "L034",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    {
+      "id": "L035",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    {
+      "id": "L036",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    {
+      "id": "L037",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    {
+      "id": "L039",
+      "status": [
+        "unknown-date",
+        "unresolved-sender"
+      ]
+    },
+    {
+      "id": "L042",
+      "status": [
+        "probable-identities"
+      ]
+    },
+    {
+      "id": "L043",
+      "status": [
+        "probable-recipient"
+      ]
+    },
+    {
+      "id": "L044",
+      "status": [
+        "probable-recipient"
+      ]
+    },
+    {
+      "id": "L045",
+      "status": [
+        "inferred-year",
+        "probable-recipient"
+      ]
+    },
+    {
+      "id": "L046",
+      "status": [
+        "unknown-date",
+        "probable-recipient"
+      ]
+    },
+    {
+      "id": "L047",
+      "status": [
+        "unknown-date",
+        "unresolved-sender",
+        "incomplete-document"
+      ]
+    },
+    {
+      "id": "L048",
+      "status": [
+        "unknown-date"
+      ]
+    },
+    {
+      "id": "L049",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    {
+      "id": "L050",
+      "status": [
+        "partial-date",
+        "uncertain-sender"
+      ]
+    },
+    {
+      "id": "L052",
+      "status": [
+        "unknown-date",
+        "unresolved-authorship"
+      ]
+    },
+    {
+      "id": "L053",
+      "status": [
+        "unknown-date",
+        "probable-author"
+      ]
+    },
+    {
+      "id": "L054",
+      "status": [
+        "unknown-date",
+        "unresolved-authorship"
+      ]
+    },
+    {
+      "id": "L055",
+      "status": [
+        "unknown-date",
+        "probable-author"
+      ]
+    },
+    {
+      "id": "L056",
+      "status": [
+        "unknown-date",
+        "unresolved-sender",
+        "incomplete-document"
+      ]
+    }
+  ]
+}

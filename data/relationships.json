@@ -1,0 +1,1036 @@
+{
+  "generatedAt": "2026-07-12T09:17:45.677Z",
+  "schemaVersion": 1,
+  "lanes": {
+    "wangyuan": "王媛",
+    "family": "父母 / 家庭",
+    "wangwei": "王伟",
+    "friends": "同学 / 朋友",
+    "signature": "花体署名人",
+    "other": "其他 / 待确认"
+  },
+  "people": {
+    "wang-yuan": "王媛",
+    "wang-wei": "王伟",
+    "grandfather": "祖父",
+    "mother": "母亲",
+    "father": "父亲",
+    "parents": "父母",
+    "family-members": "家人",
+    "younger-brother-uncertain": "弟弟〔身份待确认〕",
+    "yu-guang": "宇光",
+    "xiao-yi-uncertain": "晓毅〔疑〕",
+    "li-xuexiong-uncertain": "李学雄〔疑〕",
+    "chang-yan-uncertain": "昌艳〔疑〕",
+    "flourish-signature": "花体署名人",
+    "yang-jie": "杨洁",
+    "zhou-uncertain": "周〔暂读〕",
+    "yong": "勇",
+    "unknown-l024": "L024 未署名写信人",
+    "xiaoyan-uncertain": "晓妍〔疑〕",
+    "wang-zhi": "王志",
+    "li-jun": "李俊",
+    "jianfu-uncertain": "健夫寻〔疑〕",
+    "wu-jing-uncertain": "吴静〔疑〕",
+    "yanyan-uncertain": "燕燕〔疑〕",
+    "li-jingya-uncertain": "李景雅〔疑〕",
+    "li-zixiong-uncertain": "李子雄〔疑〕",
+    "pang-gang-uncertain": "庞刚弟〔疑〕",
+    "little-brother": "小弟",
+    "unknown-brother": "未署名兄弟",
+    "xiao-an": "小安",
+    "unknown-l047": "L047 未署名写信人",
+    "yan-han": "燕含",
+    "li-yuxiong": "李宇雄",
+    "xinguang-uncertain": "心官〔疑〕",
+    "unknown-l052": "L052 未署名写作者",
+    "unknown-l054": "L054 未署名笔记者",
+    "unknown-l056": "L056 未署名写信人",
+    "dali-medical-college": "大理医学院"
+  },
+  "letters": {
+    "L001": {
+      "kind": "letter",
+      "date": "1993-03-21",
+      "datePrecision": "day",
+      "from": [
+        "wang-yuan"
+      ],
+      "fromLabel": "王媛",
+      "to": [
+        "grandfather"
+      ],
+      "toLabel": "祖父",
+      "lane": "wangyuan",
+      "toLane": "family"
+    },
+    "L002": {
+      "kind": "letter",
+      "date": "1994-08-06",
+      "datePrecision": "day",
+      "from": [
+        "mother",
+        "father"
+      ],
+      "fromLabel": "父母",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟",
+      "lane": "family",
+      "toLane": "wangwei"
+    },
+    "L003": {
+      "kind": "letter",
+      "date": "1994-05-23",
+      "datePrecision": "day",
+      "from": [
+        "younger-brother-uncertain"
+      ],
+      "fromLabel": "弟弟〔身份待确认〕",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "姐姐〔疑为王媛〕",
+      "lane": "family",
+      "toLane": "wangyuan",
+      "status": [
+        "uncertain-identity"
+      ]
+    },
+    "L004": {
+      "kind": "letter",
+      "date": "1994-05-18",
+      "datePrecision": "day",
+      "from": [
+        "mother",
+        "father"
+      ],
+      "fromLabel": "父母",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟",
+      "lane": "family",
+      "toLane": "wangwei",
+      "status": [
+        "date-needs-review"
+      ]
+    },
+    "L005": {
+      "kind": "letter",
+      "date": "1994-05-17",
+      "datePrecision": "inferred-day",
+      "from": [
+        "wang-yuan"
+      ],
+      "fromLabel": "王媛",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "弟弟〔疑为王伟〕",
+      "lane": "wangyuan",
+      "toLane": "wangwei",
+      "status": [
+        "inferred-date",
+        "probable-recipient"
+      ]
+    },
+    "L006": {
+      "kind": "letter",
+      "date": "1994-05-03",
+      "datePrecision": "day",
+      "from": [
+        "yu-guang"
+      ],
+      "fromLabel": "宇光",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛",
+      "lane": "friends",
+      "toLane": "wangyuan"
+    },
+    "L007": {
+      "kind": "letter",
+      "date": "1994-04-29",
+      "datePrecision": "day",
+      "from": [
+        "mother",
+        "father"
+      ],
+      "fromLabel": "父母",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟",
+      "lane": "family",
+      "toLane": "wangwei"
+    },
+    "L008": {
+      "kind": "letter",
+      "date": "1994-04-17",
+      "datePrecision": "day",
+      "from": [
+        "xiao-yi-uncertain"
+      ],
+      "fromLabel": "晓毅〔疑〕",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛〔疑〕",
+      "lane": "friends",
+      "toLane": "wangyuan",
+      "status": [
+        "uncertain-identity"
+      ]
+    },
+    "L009": {
+      "kind": "letter",
+      "date": "1994-04-15",
+      "datePrecision": "day",
+      "from": [
+        "li-xuexiong-uncertain"
+      ],
+      "fromLabel": "李学雄〔疑〕",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛",
+      "lane": "friends",
+      "toLane": "wangyuan"
+    },
+    "L010": {
+      "kind": "letter",
+      "date": "1994-04-06",
+      "datePrecision": "inferred-day",
+      "from": [
+        "mother",
+        "father",
+        "wang-yuan"
+      ],
+      "fromLabel": "父母、姐姐",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟",
+      "lane": "family",
+      "toLane": "wangwei",
+      "status": [
+        "inferred-year"
+      ]
+    },
+    "L011": {
+      "kind": "letter",
+      "date": "1996-02-04",
+      "datePrecision": "day",
+      "from": [
+        "mother",
+        "father"
+      ],
+      "fromLabel": "父母",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟",
+      "lane": "family",
+      "toLane": "wangwei"
+    },
+    "L012": {
+      "kind": "note",
+      "date": "1996-02-04",
+      "datePrecision": "day",
+      "from": [
+        "mother",
+        "father"
+      ],
+      "fromLabel": "父母",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟",
+      "lane": "family",
+      "toLane": "wangwei"
+    },
+    "L013": {
+      "kind": "letter",
+      "date": "1996-03-05",
+      "datePrecision": "day",
+      "from": [
+        "chang-yan-uncertain"
+      ],
+      "fromLabel": "昌艳〔疑〕",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟〔原文称子伟〕",
+      "lane": "friends",
+      "toLane": "wangwei",
+      "status": [
+        "uncertain-identity"
+      ]
+    },
+    "L014": {
+      "kind": "letter",
+      "date": "1996-05-20",
+      "datePrecision": "day",
+      "from": [
+        "flourish-signature"
+      ],
+      "fromLabel": "花体署名人",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟",
+      "lane": "signature",
+      "toLane": "wangwei",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    "L015": {
+      "kind": "letter",
+      "date": "1996-05-15",
+      "datePrecision": "day",
+      "from": [
+        "mother"
+      ],
+      "fromLabel": "母亲",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟",
+      "lane": "family",
+      "toLane": "wangwei"
+    },
+    "L016": {
+      "kind": "letter",
+      "date": "1996-06-06",
+      "datePrecision": "day",
+      "from": [
+        "flourish-signature"
+      ],
+      "fromLabel": "花体署名人",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟",
+      "lane": "signature",
+      "toLane": "wangwei",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    "L017": {
+      "kind": "letter",
+      "date": "1995-09-11",
+      "datePrecision": "day",
+      "from": [
+        "yang-jie"
+      ],
+      "fromLabel": "杨洁",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛",
+      "lane": "friends",
+      "toLane": "wangyuan"
+    },
+    "L018": {
+      "kind": "letter",
+      "date": "1995-08-14",
+      "datePrecision": "day",
+      "from": [
+        "zhou-uncertain"
+      ],
+      "fromLabel": "周〔暂读〕",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛",
+      "lane": "friends",
+      "toLane": "wangyuan",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    "L019": {
+      "kind": "letter",
+      "date": "1995-04-15",
+      "datePrecision": "day",
+      "from": [
+        "wang-wei"
+      ],
+      "fromLabel": "王伟",
+      "to": [
+        "mother",
+        "wang-yuan"
+      ],
+      "toLabel": "母亲、姐姐",
+      "lane": "wangwei",
+      "toLane": "family"
+    },
+    "L020": {
+      "kind": "letter",
+      "date": "1996-04-24",
+      "datePrecision": "day",
+      "from": [
+        "flourish-signature"
+      ],
+      "fromLabel": "花体署名人",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟〔原文称子伟〕",
+      "lane": "signature",
+      "toLane": "wangwei",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    "L021": {
+      "kind": "letter",
+      "date": "1996-04-09",
+      "datePrecision": "day",
+      "from": [
+        "wang-wei"
+      ],
+      "fromLabel": "王伟",
+      "to": [
+        "father",
+        "mother",
+        "wang-yuan"
+      ],
+      "toLabel": "父母、姐姐",
+      "lane": "wangwei",
+      "toLane": "family"
+    },
+    "L022": {
+      "kind": "letter",
+      "date": "1996-05-23",
+      "datePrecision": "day",
+      "from": [
+        "flourish-signature"
+      ],
+      "fromLabel": "花体署名人",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟",
+      "lane": "signature",
+      "toLane": "wangwei",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    "L023": {
+      "kind": "letter",
+      "date": "1994-04-12",
+      "datePrecision": "day",
+      "from": [
+        "yong"
+      ],
+      "fromLabel": "勇",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "姐姐〔疑为王媛〕",
+      "lane": "family",
+      "toLane": "wangyuan",
+      "status": [
+        "probable-recipient"
+      ]
+    },
+    "L024": {
+      "kind": "letter",
+      "date": "1995-09-19",
+      "datePrecision": "day",
+      "from": [
+        "unknown-l024"
+      ],
+      "fromLabel": "未署名写信人",
+      "to": [],
+      "toLabel": "小笼包〔身份待确认〕",
+      "lane": "other",
+      "status": [
+        "unresolved-sender",
+        "unresolved-recipient"
+      ]
+    },
+    "L025": {
+      "kind": "letter",
+      "date": "1996-02-29",
+      "datePrecision": "day",
+      "from": [
+        "flourish-signature"
+      ],
+      "fromLabel": "花体署名人",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟",
+      "lane": "signature",
+      "toLane": "wangwei",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    "L026": {
+      "kind": "letter",
+      "date": "1996-03-17",
+      "datePrecision": "day",
+      "from": [
+        "flourish-signature"
+      ],
+      "fromLabel": "花体署名人",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟",
+      "lane": "signature",
+      "toLane": "wangwei",
+      "status": [
+        "uncertain-sender",
+        "references-missing-letter"
+      ]
+    },
+    "L027": {
+      "kind": "letter",
+      "date": "1995-09-12",
+      "datePrecision": "day",
+      "from": [
+        "xiaoyan-uncertain"
+      ],
+      "fromLabel": "晓妍〔疑〕",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛",
+      "lane": "friends",
+      "toLane": "wangyuan",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    "L028": {
+      "kind": "letter",
+      "date": "1992-04-06",
+      "datePrecision": "day",
+      "from": [
+        "wang-zhi"
+      ],
+      "fromLabel": "王志",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟",
+      "lane": "friends",
+      "toLane": "wangwei"
+    },
+    "L029": {
+      "kind": "letter",
+      "date": "1994-10-12",
+      "datePrecision": "day",
+      "from": [
+        "yong"
+      ],
+      "fromLabel": "勇〔疑〕",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "姐姐〔疑为王媛〕",
+      "lane": "family",
+      "toLane": "wangyuan",
+      "status": [
+        "uncertain-sender",
+        "probable-recipient"
+      ]
+    },
+    "L030": {
+      "kind": "letter",
+      "date": "1994-06-16",
+      "datePrecision": "day",
+      "from": [
+        "li-jun"
+      ],
+      "fromLabel": "李俊",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛",
+      "lane": "friends",
+      "toLane": "wangyuan"
+    },
+    "L031": {
+      "kind": "letter",
+      "date": "1994",
+      "datePrecision": "year",
+      "from": [
+        "jianfu-uncertain"
+      ],
+      "fromLabel": "健夫寻〔疑〕",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛",
+      "lane": "friends",
+      "toLane": "wangyuan",
+      "dateLabel": "1994 年某月 24 日",
+      "status": [
+        "partial-date",
+        "uncertain-sender"
+      ]
+    },
+    "L032": {
+      "kind": "letter",
+      "date": "1993-05-29",
+      "datePrecision": "day",
+      "from": [
+        "wu-jing-uncertain"
+      ],
+      "fromLabel": "吴静〔疑〕",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟",
+      "lane": "friends",
+      "toLane": "wangwei",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    "L033": {
+      "kind": "letter",
+      "date": "1993-12-18",
+      "datePrecision": "day",
+      "from": [
+        "wang-yuan"
+      ],
+      "fromLabel": "王媛",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "弟弟〔疑为王伟〕",
+      "lane": "wangyuan",
+      "toLane": "wangwei",
+      "status": [
+        "probable-recipient"
+      ]
+    },
+    "L034": {
+      "kind": "letter",
+      "date": "1996-02-18",
+      "datePrecision": "day",
+      "from": [
+        "yanyan-uncertain"
+      ],
+      "fromLabel": "燕燕〔疑〕",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "王伟",
+      "lane": "friends",
+      "toLane": "wangwei",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    "L035": {
+      "kind": "letter",
+      "date": "1994-05-06",
+      "datePrecision": "day",
+      "from": [
+        "li-jingya-uncertain"
+      ],
+      "fromLabel": "李景雅〔疑〕",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛",
+      "lane": "friends",
+      "toLane": "wangyuan",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    "L036": {
+      "kind": "letter",
+      "date": "1994-06-30",
+      "datePrecision": "day",
+      "from": [
+        "li-zixiong-uncertain"
+      ],
+      "fromLabel": "李子雄〔疑〕",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛",
+      "lane": "friends",
+      "toLane": "wangyuan",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    "L037": {
+      "kind": "letter",
+      "date": "1994-04-27",
+      "datePrecision": "day",
+      "from": [
+        "pang-gang-uncertain"
+      ],
+      "fromLabel": "庞刚弟〔疑〕",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛",
+      "lane": "friends",
+      "toLane": "wangyuan",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    "L038": {
+      "kind": "letter",
+      "date": "1996-12-31",
+      "datePrecision": "day",
+      "from": [
+        "little-brother"
+      ],
+      "fromLabel": "小弟",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛",
+      "lane": "family",
+      "toLane": "wangyuan"
+    },
+    "L039": {
+      "kind": "letter",
+      "date": null,
+      "datePrecision": "unknown",
+      "dateLabel": "新年前后，年份未明",
+      "from": [
+        "unknown-brother"
+      ],
+      "fromLabel": "未署名兄弟",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛",
+      "lane": "other",
+      "toLane": "wangyuan",
+      "status": [
+        "unknown-date",
+        "unresolved-sender"
+      ]
+    },
+    "L040": {
+      "kind": "letter",
+      "date": "1994-02-23",
+      "datePrecision": "day",
+      "from": [
+        "xiao-an"
+      ],
+      "fromLabel": "小安",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛",
+      "lane": "friends",
+      "toLane": "wangyuan"
+    },
+    "L041": {
+      "kind": "letter",
+      "date": "1994-05-22",
+      "datePrecision": "day",
+      "from": [
+        "yu-guang"
+      ],
+      "fromLabel": "宇光",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛",
+      "lane": "friends",
+      "toLane": "wangyuan"
+    },
+    "L042": {
+      "kind": "letter",
+      "date": "1993-09-11",
+      "datePrecision": "day",
+      "from": [
+        "wang-yuan"
+      ],
+      "fromLabel": "姐姐〔疑为王媛〕",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "弟弟〔疑为王伟〕",
+      "lane": "wangyuan",
+      "toLane": "wangwei",
+      "status": [
+        "probable-identities"
+      ]
+    },
+    "L043": {
+      "kind": "letter",
+      "date": "1993-12-27",
+      "datePrecision": "day",
+      "from": [
+        "wang-yuan"
+      ],
+      "fromLabel": "王媛",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "弟弟〔疑为王伟〕",
+      "lane": "wangyuan",
+      "toLane": "wangwei",
+      "status": [
+        "probable-recipient"
+      ]
+    },
+    "L044": {
+      "kind": "letter",
+      "date": "1994-02-23",
+      "datePrecision": "day",
+      "from": [
+        "wang-yuan"
+      ],
+      "fromLabel": "王媛",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "弟弟〔疑为王伟〕",
+      "lane": "wangyuan",
+      "toLane": "wangwei",
+      "status": [
+        "probable-recipient"
+      ]
+    },
+    "L045": {
+      "kind": "letter",
+      "date": "1994-04-20",
+      "datePrecision": "inferred-day",
+      "from": [
+        "wang-yuan"
+      ],
+      "fromLabel": "王媛",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "弟弟〔疑为王伟〕",
+      "lane": "wangyuan",
+      "toLane": "wangwei",
+      "status": [
+        "inferred-year",
+        "probable-recipient"
+      ]
+    },
+    "L046": {
+      "kind": "note",
+      "date": null,
+      "datePrecision": "unknown",
+      "from": [
+        "wang-yuan"
+      ],
+      "fromLabel": "王媛",
+      "to": [
+        "wang-wei"
+      ],
+      "toLabel": "弟弟〔疑为王伟〕",
+      "lane": "wangyuan",
+      "toLane": "wangwei",
+      "status": [
+        "unknown-date",
+        "probable-recipient"
+      ]
+    },
+    "L047": {
+      "kind": "fragment",
+      "date": null,
+      "datePrecision": "unknown",
+      "from": [
+        "unknown-l047"
+      ],
+      "fromLabel": "未署名写信人",
+      "to": [
+        "yan-han"
+      ],
+      "toLabel": "燕含",
+      "lane": "other",
+      "status": [
+        "unknown-date",
+        "unresolved-sender",
+        "incomplete-document"
+      ]
+    },
+    "L048": {
+      "kind": "artifact",
+      "date": null,
+      "datePrecision": "unknown",
+      "from": [],
+      "fromLabel": "招生志愿表",
+      "to": [],
+      "toLabel": "",
+      "about": [
+        "li-yuxiong"
+      ],
+      "aboutLabel": "李宇雄",
+      "lane": "other",
+      "status": [
+        "unknown-date"
+      ]
+    },
+    "L049": {
+      "kind": "letter",
+      "date": "1993-03-20",
+      "datePrecision": "day",
+      "from": [
+        "xinguang-uncertain"
+      ],
+      "fromLabel": "心官〔疑〕",
+      "to": [
+        "father",
+        "mother",
+        "family-members"
+      ],
+      "toLabel": "父母、姐姐",
+      "lane": "other",
+      "toLane": "family",
+      "status": [
+        "uncertain-sender"
+      ]
+    },
+    "L050": {
+      "kind": "note",
+      "date": null,
+      "datePrecision": "partial",
+      "dateLabel": "11 月某日，年份未明",
+      "from": [
+        "li-xuexiong-uncertain"
+      ],
+      "fromLabel": "李学雄〔疑〕",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛",
+      "lane": "friends",
+      "toLane": "wangyuan",
+      "status": [
+        "partial-date",
+        "uncertain-sender"
+      ]
+    },
+    "L051": {
+      "kind": "artifact",
+      "date": "1995-07-20",
+      "datePrecision": "day",
+      "from": [
+        "dali-medical-college"
+      ],
+      "fromLabel": "大理医学院",
+      "to": [
+        "family-members"
+      ],
+      "toLabel": "王媛家长",
+      "about": [
+        "wang-yuan"
+      ],
+      "aboutLabel": "王媛",
+      "lane": "wangyuan"
+    },
+    "L052": {
+      "kind": "manuscript",
+      "date": null,
+      "datePrecision": "unknown",
+      "from": [
+        "unknown-l052"
+      ],
+      "fromLabel": "未署名写作者",
+      "to": [],
+      "toLabel": "",
+      "lane": "other",
+      "status": [
+        "unknown-date",
+        "unresolved-authorship"
+      ]
+    },
+    "L053": {
+      "kind": "letter",
+      "date": null,
+      "datePrecision": "unknown",
+      "from": [
+        "wang-yuan"
+      ],
+      "fromLabel": "王媛〔据正文推定〕",
+      "to": [
+        "father",
+        "mother"
+      ],
+      "toLabel": "父母",
+      "lane": "wangyuan",
+      "toLane": "family",
+      "status": [
+        "unknown-date",
+        "probable-author"
+      ]
+    },
+    "L054": {
+      "kind": "note",
+      "date": null,
+      "datePrecision": "unknown",
+      "from": [
+        "unknown-l054"
+      ],
+      "fromLabel": "未署名笔记者",
+      "to": [],
+      "toLabel": "",
+      "lane": "other",
+      "status": [
+        "unknown-date",
+        "unresolved-authorship"
+      ]
+    },
+    "L055": {
+      "kind": "manuscript",
+      "date": null,
+      "datePrecision": "unknown",
+      "from": [
+        "wang-yuan"
+      ],
+      "fromLabel": "王媛〔据家庭与升学语境推定〕",
+      "to": [],
+      "toLabel": "写给自己",
+      "about": [
+        "wang-yuan"
+      ],
+      "aboutLabel": "王媛",
+      "lane": "wangyuan",
+      "status": [
+        "unknown-date",
+        "probable-author"
+      ]
+    },
+    "L056": {
+      "kind": "fragment",
+      "date": null,
+      "datePrecision": "unknown",
+      "from": [
+        "unknown-l056"
+      ],
+      "fromLabel": "未署名同学",
+      "to": [
+        "wang-yuan"
+      ],
+      "toLabel": "王媛",
+      "lane": "friends",
+      "toLane": "wangyuan",
+      "status": [
+        "unknown-date",
+        "unresolved-sender",
+        "incomplete-document"
+      ]
+    }
+  }
+}

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4efe4" />
+    <title>信格｜通信时间线 Demo</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 fill=%22%239d3f2d%22/><text x=%2232%22 y=%2244%22 text-anchor=%22middle%22 font-size=%2240%22 fill=%22white%22>信</text></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="flow.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <header class="topbar">
+        <button id="homeButton" class="brand brand-button" type="button" aria-label="返回通信时间线">
+          <span class="brand-mark" aria-hidden="true">信</span>
+          <span>
+            <strong>信格</strong>
+            <small>人生流图 · 1992—1996</small>
+          </span>
+        </button>
+        <div class="top-actions">
+          <button id="showAllLanes" class="quiet-action is-hidden" type="button">显示全部人物</button>
+          <button id="searchButton" class="search-trigger" type="button" aria-label="搜索全部文字">
+            <span aria-hidden="true">⌕</span>
+            <span>搜索全部文字</span>
+            <kbd>⌘ K</kbd>
+          </button>
+        </div>
+      </header>
+
+      <main id="flowView" class="flow-view">
+        <header class="flow-intro">
+          <div>
+            <p class="eyebrow">横向人物，纵向时间</p>
+            <h1>几条同时发生的人生</h1>
+          </div>
+        </header>
+
+        <section class="flow-board" aria-label="人物通信时间线">
+          <div class="flow-scroll">
+            <div id="laneHeaders" class="lane-headers"></div>
+            <div id="mapCanvas" class="map-canvas">
+              <div id="yearMarkers" class="year-markers"></div>
+              <svg id="connectorLayer" class="connector-layer" aria-hidden="true"></svg>
+              <div id="laneColumns" class="lane-columns"></div>
+            </div>
+          </div>
+          <div class="map-legend" aria-label="节点图例">
+            <span class="legend-route"><b>写信人</b><em>→</em><b>收信人</b></span>
+            <span><i class="legend-letter"></i>信件</span>
+            <span><i class="legend-note"></i>便条 / 笔记</span>
+            <span><i class="legend-artifact"></i>表格等资料</span>
+            <span><i class="legend-manuscript"></i>手稿 / 自述</span>
+            <span><i class="legend-fragment"></i>文字残片</span>
+            <span><i class="legend-missing"></i>缺失／不确定资料</span>
+          </div>
+        </section>
+
+        <aside id="nodePreview" class="node-preview" aria-live="polite" aria-hidden="true">
+          <button id="closePreview" class="preview-close" type="button" aria-label="关闭预览">×</button>
+          <p id="previewEyebrow" class="eyebrow"></p>
+          <h2 id="previewTitle"></h2>
+          <div id="previewMeta" class="preview-meta"></div>
+          <p id="previewText" class="preview-text"></p>
+          <div id="previewHint" class="preview-hint"></div>
+          <button id="openDocument" class="primary-action" type="button">打开完整档案 <span aria-hidden="true">→</span></button>
+        </aside>
+      </main>
+
+      <main id="readerView" class="workspace reader-workspace is-hidden">
+        <section class="reader-shell" aria-live="polite">
+          <button id="backToMap" class="back-to-map" type="button">← 返回通信时间线</button>
+          <header class="letter-header">
+            <div>
+              <p id="letterEyebrow" class="eyebrow"></p>
+              <h1 id="letterTitle"></h1>
+            </div>
+            <div id="letterMeta" class="header-meta"></div>
+          </header>
+
+          <div class="reader-grid">
+            <section class="facsimile-panel" aria-label="信件原件">
+              <div class="panel-label">
+                <span>原件</span>
+                <span id="pageStatus"></span>
+              </div>
+              <div id="imageStage" class="image-stage">
+                <img id="pageImage" alt="" draggable="false" />
+                <div class="paper-shadow" aria-hidden="true"></div>
+              </div>
+              <div class="image-toolbar" aria-label="原件浏览控制">
+                <button id="prevPage" type="button" aria-label="上一页">←</button>
+                <button id="zoomOut" type="button" aria-label="缩小">−</button>
+                <button id="zoomReset" type="button">适合</button>
+                <button id="zoomIn" type="button" aria-label="放大">＋</button>
+                <button id="nextPage" type="button" aria-label="下一页">→</button>
+              </div>
+              <div id="thumbnailList" class="thumbnail-list" aria-label="页面缩略图"></div>
+            </section>
+
+            <section class="text-panel" aria-label="信件文字">
+              <div class="text-tabs" role="tablist" aria-label="文字信息类型">
+                <button type="button" role="tab" data-tab="transcript" aria-selected="true">原文转录</button>
+                <button type="button" role="tab" data-tab="summary" aria-selected="false">内容摘要</button>
+                <button type="button" role="tab" data-tab="archive" aria-selected="false">全部档案</button>
+                <button type="button" role="tab" data-tab="notes" aria-selected="false">校勘</button>
+              </div>
+              <div id="textContent" class="text-content"></div>
+            </section>
+          </div>
+        </section>
+      </main>
+
+      <dialog id="searchDialog" class="search-dialog">
+        <form method="dialog" class="search-box">
+          <div class="search-input-row">
+            <span aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="试试：高考、回信、朋友、退伍、照片……" autocomplete="off" />
+            <button value="cancel" aria-label="关闭搜索">关闭</button>
+          </div>
+          <div id="searchResults" class="search-results"></div>
+        </form>
+      </dialog>
+
+      <div id="loadingState" class="loading-state">正在加载通信记录……</div>
+    </div>
+    <script type="module" src="flow.js"></script>
+  </body>
+</html>
